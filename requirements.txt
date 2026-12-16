@@ -1,0 +1,5 @@
+numpy>=1.23
+pandas>=1.5
+requests>=2.28
+reportlab>=3.6      # optional: only for the PDF output
+scikit-learn>=1.1
